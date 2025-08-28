@@ -1,0 +1,175 @@
+
+body{
+    margin: 0%;
+    padding: 0%;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    scroll-behavior: smooth; 
+}
+.navbar{
+    background-color:rgb(33, 33, 112);
+    width: 100%;
+    height: 80px;
+    color: white;
+    position: sticky;
+    z-index: 99;
+    top: 0;
+}
+.bed a{
+    text-decoration: none;
+    color: white;
+}
+.bed li{
+    text-decoration: none;
+}
+.ban1{
+    width: 100%;
+    height:400px;
+}
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    margin-right: 10px;
+    gap: 10px;
+    margin-top: 30px;
+}
+.navbar li{
+    color: white; 
+}
+.navbar li:active{
+    color: white;
+}
+.navbar li:visited{
+    color: white;
+}
+li{
+    border-radius: 5px;
+    transition: transform 1s;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+    list-style: none;
+}
+
+li:hover{
+    transform: scale(1.1);
+    border-bottom: 1px solid black;
+}
+.head1{
+    margin-left: 10px;
+}
+.new1{
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    font-size: 2rem;
+}
+.products{
+    justify-content:space-evenly;
+    margin-left: 20px;
+}
+.products h3,.arrival h3{
+    text-align: center;
+}
+.airpods{
+    border: 2px solid black;
+}
+.camera{
+    border: 2px solid black;
+}
+.laptop{
+    border: 2px solid black;
+}
+.fridge{
+    border: 2px solid black;
+}
+.mobile{
+    border: 2px solid black;
+}
+.tv{
+    border: 2px solid black;
+}
+.watch{
+    border: 2px solid black;
+}
+.arrival{
+    margin-left: 20px;
+}
+.ban2{
+    width: 100%;
+    height:400px;
+}
+.discount{
+    display: flex;
+    justify-content: space-evenly;
+}
+.s,.sa,.sai,.dis1,.dis2,.dis3{
+    max-width: 100%;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+.footer{
+    margin-top: 20px;
+    background-color:rgb(33, 33, 112);
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+}
+.pod{
+    width: 350px;
+    height: 350px;
+    margin: 100px;
+    
+}
+.details{
+    display: flex;
+}
+.left{
+    width: 100%;
+    
+    border:2px solid black
+}
+.right{
+    width: 100%;
+    text-align: center;
+    
+    border:2px solid black
+}
+.h4{
+    justify-content: space-around;
+}
+.button{
+    
+}
+.buy{
+    width: 10rem;
+    height: 3rem;
+    margin: 20px;
+    color: red;
+    background-color: aquamarine;
+}
+.add{
+    width: 10rem;
+    height: 3rem;
+    margin: 20px;
+    color: rgb(161, 53, 53);
+    background-color: aquamarine;
+}
+.cart-product{
+    text-align: center;
+    margin-top: 260px;
+}
+.qwe{
+    background-color:rgb(60, 60, 158);
+}
+.buy-product{
+    text-align: center;
+    margin-top: 150px;
+    color: white;
+}
